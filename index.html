@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HTML & CSS: Первые шаги</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div id="progress-container">
+    <div id="progress-bar"></div>
+  </div>
+
+  <div class="screen active" id="screen-welcome">
+    <h1>HTML & CSS: Первые шаги</h1>
+    <p>Добро пожаловать в интерактивный тренажёр! Здесь вы изучите основы веб-разработки.</p>
+    <p>Вас ждут 6 тем и 18 заданий. Отвечайте на вопросы, пишите код и проверяйте себя.</p>
+    <button onclick="showScreen('screen-topics')">Начать обучение</button>
+  </div>
+
+  <div class="screen" id="screen-topics">
+    <h2>Выберите тему</h2>
+    <div id="topics-list"></div>
+  </div>
+
+  <div class="screen" id="screen-task">
+    <h2 id="task-title">Тема</h2>
+    <p id="task-desc" style="color: #2f6fed; font-weight: bold;">Задание</p>
+    
+    <div class="task-layout">
+      <div class="task-left">
+        <h3 style="margin-top:0;">Условие:</h3>
+        <p id="task-question"></p>
+        <div id="task-hint-area"></div>
+      </div>
+      <div class="task-right" id="task-workspace"></div>
+    </div>
+
+    <div style="margin-top: 20px; text-align: right;">
+      <button id="btn-check" onclick="checkAnswer()">Проверить</button>
+      <button id="btn-next" onclick="nextTask()" style="display:none; background-color: #2e7d32;">Следующее задание</button>
+    </div>
+    
+    <div id="task-result" class="result-msg"></div>
+  </div>
+
+  <div class="screen" id="screen-finish">
+    <h1>Обучение завершено!</h1>
+    <p>Вы прошли все темы и готовы двигаться дальше.</p>
+    <button onclick="restartApp()">Пройти заново</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
